@@ -1,0 +1,8 @@
+# Bildirim kaydı: kullanıcı adı, proje klasörleri ve çalışma saatleri içerir
+notify.log
+
+# Kişisel ayar: emote'un ekrandaki yeri ve boyutu
+claude-pet.ini
+
+# Derlenmiş program: build.ps1 ile yeniden oluşturulur
+ClaudePet.exe
